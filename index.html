@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sanjaykumar R, BCA graduate and entry-level software developer in Chennai. Projects in ASP.NET, C#, SQL Server, HTML, CSS and JavaScript.">
+  <title>Sanjaykumar R | Software Developer</title>
+  <style>
+    :root { color-scheme: light; --ink:#172b3a; --muted:#536879; --blue:#155eef; --teal:#0c8f83; --paper:#f5f8fb; --line:#dbe5ed; --white:#fff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color:var(--ink); background:var(--paper); line-height:1.65; }
+    a { color:inherit; }
+    .wrap { width:min(1080px, calc(100% - 40px)); margin-inline:auto; }
+    header { padding:18px 0; background:rgba(255,255,255,.92); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { font-size:1.05rem; font-weight:800; letter-spacing:.02em; text-decoration:none; }
+    nav { display:flex; gap:22px; flex-wrap:wrap; }
+    nav a { color:var(--muted); font-size:.9rem; font-weight:650; text-decoration:none; }
+    nav a:hover, nav a:focus-visible { color:var(--blue); }
+    .hero { padding:82px 0 72px; background:radial-gradient(ellipse at 80% 0%, #dcecff 0, transparent 42%), linear-gradient(145deg,#fff 0%,#f4f8fc 72%); }
+    .hero-grid { display:grid; grid-template-columns:1.4fr .6fr; gap:48px; align-items:center; }
+    .eyebrow { color:var(--teal); font-size:.82rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+    h1 { margin:10px 0 8px; max-width:760px; font-size:clamp(2.5rem, 7vw, 4.5rem); line-height:1.06; letter-spacing:-.055em; }
+    .role { margin:0; color:var(--blue); font-size:clamp(1.12rem,2.3vw,1.5rem); font-weight:700; }
+    .intro { max-width:690px; margin:22px 0 28px; color:var(--muted); font-size:1.08rem; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:10px 18px; border-radius:10px; font-weight:750; text-decoration:none; }
+    .button.primary { background:var(--blue); color:white; box-shadow:0 8px 20px #155eef25; }
+    .button.secondary { background:white; color:var(--ink); border:1px solid var(--line); }
+    .hero-card { padding:25px; border:1px solid #d9e5f1; border-radius:18px; background:rgba(255,255,255,.85); box-shadow:0 20px 50px #1f3b5810; }
+    .initials { display:grid; place-items:center; width:64px; height:64px; margin-bottom:18px; border-radius:18px; background:#e8f0ff; color:var(--blue); font-size:1.4rem; font-weight:850; }
+    .hero-card strong { display:block; font-size:1.05rem; }
+    .hero-card p { margin:5px 0 14px; color:var(--muted); font-size:.94rem; }
+    .availability { display:inline-flex; align-items:center; gap:8px; padding:7px 11px; border-radius:999px; background:#e9f8f3; color:#087563; font-size:.8rem; font-weight:750; }
+    .dot { width:8px; height:8px; border-radius:50%; background:#0caa85; }
+    section { padding:68px 0; }
+    .section-head { display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:27px; }
+    .section-kicker { margin:0 0 4px; color:var(--teal); font-size:.76rem; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+    h2 { margin:0; font-size:clamp(1.8rem,4vw,2.45rem); letter-spacing:-.035em; line-height:1.2; }
+    .section-note { max-width:420px; margin:0; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .card { padding:23px; border:1px solid var(--line); border-radius:16px; background:var(--white); }
+    .card h3 { margin:0 0 8px; font-size:1.12rem; line-height:1.35; }
+    .project-link { display:inline-flex; margin-top:15px; padding:9px 13px; border-radius:9px; background:var(--blue); color:white; font-size:.88rem; font-weight:750; text-decoration:none; }
+    .project-link:hover { background:#0d48c6; }
+    .project-note { margin-top:10px !important; font-size:.82rem; }
+    .card p { margin:0; color:var(--muted); }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:17px; }
+    .tag { padding:5px 10px; border:1px solid #e0eaf2; border-radius:999px; background:#f5f9fc; color:#38546b; font-size:.78rem; font-weight:700; }
+    .split { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+    .skill-group { padding:20px 22px; border:1px solid var(--line); border-radius:14px; background:#fff; }
+    .skill-group h3 { margin:0 0 12px; font-size:1rem; }
+    .skill-group .tags { margin-top:0; }
+    .timeline { display:grid; gap:16px; }
+    .timeline-item { padding:22px 24px; border:1px solid var(--line); border-left:4px solid var(--teal); border-radius:12px; background:white; }
+    .timeline-item h3 { margin:0; font-size:1.08rem; }
+    .meta { margin:3px 0 10px; color:var(--teal); font-size:.9rem; font-weight:750; }
+    .timeline-item p { margin:0; color:var(--muted); }
+    .education { display:flex; justify-content:space-between; gap:20px; align-items:flex-start; }
+    .score { color:var(--blue); white-space:nowrap; font-weight:800; }
+    #contact { padding-bottom:76px; }
+    .contact-box { display:grid; grid-template-columns:1fr auto; align-items:center; gap:30px; padding:32px; border-radius:20px; color:white; background:linear-gradient(120deg,#123f65,#155eef); }
+    .contact-box h2 { color:white; }
+    .contact-box p { margin:9px 0 0; color:#deebff; }
+    .contact-links { display:flex; flex-direction:column; gap:10px; min-width:250px; }
+    .contact-links a { color:white; font-weight:700; text-decoration:none; overflow-wrap:anywhere; }
+    .contact-links a:hover { text-decoration:underline; }
+    footer { padding:21px 0; border-top:1px solid var(--line); color:var(--muted); font-size:.86rem; }
+    footer .wrap { display:flex; justify-content:space-between; gap:16px; }
+    @media (max-width:760px) {
+      .nav { align-items:flex-start; flex-direction:column; gap:10px; }
+      nav { gap:14px; }
+      .hero { padding:58px 0 50px; }
+      .hero-grid,.grid,.split,.contact-box { grid-template-columns:1fr; }
+      .hero-grid { gap:28px; }
+      .section-head { align-items:flex-start; flex-direction:column; }
+      section { padding:52px 0; }
+      .contact-links { min-width:0; }
+      footer .wrap { flex-direction:column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">SANJAYKUMAR R</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a><a href="SanjayKumar_Software_Developer_Resume.pdf" download>Download résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">BCA Graduate · Chennai</div>
+          <h1>Building useful software with care.</h1>
+          <p class="role">Entry-Level Software Developer</p>
+          <p class="intro">I’m a BCA graduate with hands-on project experience in C#, ASP.NET, SQL Server, HTML, CSS, and JavaScript. I enjoy turning practical needs into clear, useful applications and am looking to grow with a development team.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">View my projects</a>
+            <a class="button secondary" href="mailto:sanjaysk1719@gmail.com">Contact me</a><a class="button secondary" href="SanjayKumar_Software_Developer_Resume.pdf" download>Download résumé</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Profile summary">
+          <div class="initials" aria-hidden="true">SR</div>
+          <strong>Sanjaykumar R</strong>
+          <p>Software Developer · Application Development</p>
+          <span class="availability"><span class="dot" aria-hidden="true"></span>Available to join immediately</span>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head"><div><p class="section-kicker">Selected work</p><h2>Projects</h2></div><p class="section-note">Academic and personal projects that show my interest in web applications, databases, and responsive interfaces.</p></div><a class="project-link" href="SanjayKumar_Project_Source_Bundle.zip" download>Download project source bundle ↗</a>
+        <div class="grid">
+          <article class="card">
+            <h3>College Canteen Food Ordering and Management System</h3>
+            <p>The original college project used ASP.NET, C#, and SQL Server to digitize menu browsing and online ordering. I also created a separate browser demo so you can try the ordering flow.</p><a class="project-link" href="CanteenOrderingDemo.html">Open interactive demo ↗</a><p class="project-note">Demo stack: HTML, CSS, JavaScript. Basket and checkout are simulated locally; no order or payment is sent.</p>
+            <div class="tags"><span class="tag">ASP.NET</span><span class="tag">C#</span><span class="tag">Microsoft SQL Server</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          </article>
+          <article class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>This responsive portfolio presents my profile, skills, and projects across desktop and mobile screens.</p><a class="project-link" href="index.html">View portfolio site ↗</a>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Responsive Design</span></div>
+          </article>
+
+          <article class="card">
+            <h3>IssueFlow Issue Tracker</h3>
+            <p>Created a lightweight issue board with issue creation, priority labels, status updates, search, filters, and browser-based saving.</p>
+            <a class="project-link" href="IssueTrackerDemo.html">Open issue tracker ↗</a>
+            <p class="project-note">Front-end demo; data stays in this browser and is not shared with a server.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">CRUD</span><span class="tag">Local Storage</span></div>
+          </article>
+          <article class="card">
+            <h3>Campus Support Desk Database</h3>
+            <p>Designed a SQL Server schema for users, support tickets, and status history, with keys, constraints, indexes, sample records, and reporting queries.</p>
+            <a class="project-link" href="CampusSupportDesk.sql" download>Download SQL project ↗</a>
+            <div class="tags"><span class="tag">T-SQL</span><span class="tag">SQL Server</span><span class="tag">Relational Design</span><span class="tag">Reporting Queries</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" style="background:#edf3f8">
+      <div class="wrap">
+        <div class="section-head"><div><p class="section-kicker">What I work with</p><h2>Skills</h2></div></div>
+        <div class="split">
+          <div class="skill-group"><h3>Programming and web</h3><div class="tags"><span class="tag">C#</span><span class="tag">Java</span><span class="tag">Python · basic</span><span class="tag">ASP.NET</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
+          <div class="skill-group"><h3>Data and tools</h3><div class="tags"><span class="tag">Microsoft SQL Server</span><span class="tag">MySQL</span><span class="tag">DBMS</span><span class="tag">Database Design</span><span class="tag">Visual Studio</span><span class="tag">Git · basic</span><span class="tag">MS Office / Excel</span></div></div>
+          <div class="skill-group"><h3>Working strengths</h3><div class="tags"><span class="tag">Analytical Problem-Solving</span><span class="tag">Communication</span><span class="tag">Teamwork</span><span class="tag">Time Management</span><span class="tag">Quick Learner</span></div></div>
+          <div class="skill-group"><h3>Languages</h3><div class="tags"><span class="tag">English</span><span class="tag">Tamil</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><div><p class="section-kicker">Leadership and people skills</p><h2>Experience</h2></div></div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <h3>Founder and Instructor · E5 Dance Company</h3>
+            <div class="meta">Adambakkam, Chennai · 2026–Present</div>
+            <p>Founded and run a dance company, lead a team, and conduct weekly classes. Manage student communication, scheduling, and day-to-day operations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" style="background:#edf3f8">
+      <div class="wrap">
+        <div class="section-head"><div><p class="section-kicker">Academic background</p><h2>Education and highlights</h2></div></div>
+        <div class="grid">
+          <article class="card education"><div><h3>Bachelor of Computer Applications</h3><p>Madras Christian College · Chennai · 2023</p></div><div class="score">7.7 / 10</div></article>
+          <article class="card"><h3>Training and recognition</h3><p>Customer Service and English Speaking course. Judge at the National IDA Student Conference (2025). First place in multiple dance competitions across Chennai.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact-box">
+        <div><p class="section-kicker" style="color:#a5f1dc">Get in touch</p><h2>Let’s talk about a role.</h2><p>I’m based in Chennai and available to join immediately.</p></div>
+        <div class="contact-links">
+          <a href="mailto:sanjaysk1719@gmail.com">sanjaysk1719@gmail.com</a>
+          <a href="tel:+917305489254">+91 7305489254</a>
+          <a href="https://www.linkedin.com/in/sanjay-kumar-38a294263" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Sanjaykumar R</span><span>Software Developer Portfolio · Chennai, India</span></div></footer>
+</body>
+</html>
+
+
+
+
+
+
